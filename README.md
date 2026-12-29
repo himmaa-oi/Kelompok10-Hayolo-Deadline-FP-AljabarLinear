@@ -13,7 +13,7 @@ Dosen pengampu: Bu Siska Arifiani
 
 File `student_dataset_10000_rows.csv` berisi 10.000 baris dan 8 kolom, tanpa data kosong.
 
-Sumber: [si sumber data(https://www.kaggle.com/datasets/shambhurajejagadale/student-performance-prediction-dataset]
+Sumber: [https://www.kaggle.com/datasets/shambhurajejagadale/student-performance-prediction-dataset]
 
 | Kolom | Keterangan |
 |---|---|
